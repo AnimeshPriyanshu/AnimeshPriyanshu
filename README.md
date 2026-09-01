@@ -56,12 +56,6 @@
 
 ---
 
-## Activity Graph
-
-[![AnimeshPriyanshu's github activity](https://github-readme-activity-graph.vercel.app/graph?username=AnimeshPriyanshu&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&area_color=1f6feb)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
----
-
 ## Top Languages
 
 <div align="center">
