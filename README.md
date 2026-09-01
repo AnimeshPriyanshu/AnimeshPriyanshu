@@ -54,15 +54,7 @@
 
 </div>
 
----
 
-## Top Languages
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnimeshPriyanshu&layout=compact&theme=tokyonight&bg_color=0d1117&hide_border=true" />
-
-</div>
 
 ---
 
